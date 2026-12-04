@@ -1,32 +1,10 @@
 {
   "version": 1,
-  "refreshedAt": "2026-12-03T13:20:50.489Z",
+  "refreshedAt": "2026-12-04T08:23:42.814Z",
   "sources": {
-    "codechef": {
-      "status": "fresh",
-      "fetchedAt": "2026-12-03T13:20:49.604Z",
-      "data": {
-        "handle": "risbh_cf",
-        "rating": 1673,
-        "maxRating": 1694
-      }
-    },
-    "leetcode": {
-      "status": "fresh",
-      "fetchedAt": "2026-12-03T13:20:49.605Z",
-      "data": {
-        "handle": "risbhh19",
-        "solved": 215,
-        "easy": 133,
-        "medium": 75,
-        "hard": 7,
-        "contestRating": 1264,
-        "contests": 4
-      }
-    },
     "codeforces": {
       "status": "fresh",
-      "fetchedAt": "2026-12-03T13:20:49.603Z",
+      "fetchedAt": "2026-12-04T08:23:41.526Z",
       "data": {
         "handle": "Sensi__",
         "rating": 1310,
@@ -34,9 +12,18 @@
         "rank": "pupil"
       }
     },
+    "codechef": {
+      "status": "fresh",
+      "fetchedAt": "2026-12-04T08:23:41.527Z",
+      "data": {
+        "handle": "risbh_cf",
+        "rating": 1673,
+        "maxRating": 1694
+      }
+    },
     "calendar": {
       "status": "fresh",
-      "fetchedAt": "2026-12-03T13:20:49.601Z",
+      "fetchedAt": "2026-12-04T08:23:41.525Z",
       "data": {
         "days": [
           {
@@ -1881,21 +1868,26 @@
           },
           {
             "date": "2026-12-03",
+            "count": 41,
+            "level": 4
+          },
+          {
+            "date": "2026-12-04",
             "count": 0,
             "level": 0
           }
         ],
-        "total": 568
+        "total": 609
       }
     },
     "github": {
       "status": "fresh",
-      "fetchedAt": "2026-12-03T13:20:49.561Z",
+      "fetchedAt": "2026-12-04T08:23:41.493Z",
       "data": {
         "languages": [
           [
             "Python",
-            1552736
+            1553450
           ],
           [
             "TypeScript",
@@ -1911,7 +1903,7 @@
           ],
           [
             "C++",
-            264175
+            294718
           ],
           [
             "CSS",
@@ -1939,7 +1931,7 @@
           ],
           [
             "Shell",
-            3597
+            4104
           ],
           [
             "Mako",
@@ -1947,9 +1939,22 @@
           ],
           [
             "Batchfile",
-            415
+            931
           ]
         ]
+      }
+    },
+    "leetcode": {
+      "status": "fresh",
+      "fetchedAt": "2026-12-04T08:23:41.528Z",
+      "data": {
+        "handle": "risbhh19",
+        "solved": 216,
+        "easy": 134,
+        "medium": 75,
+        "hard": 7,
+        "contestRating": 1264,
+        "contests": 4
       }
     }
   }
