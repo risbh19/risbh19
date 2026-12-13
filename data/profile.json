@@ -1,29 +1,19 @@
 {
   "version": 1,
-  "refreshedAt": "2026-12-12T18:04:02.009Z",
+  "refreshedAt": "2026-12-13T07:32:20.762Z",
   "sources": {
     "codechef": {
       "status": "fresh",
-      "fetchedAt": "2026-12-12T18:04:01.221Z",
+      "fetchedAt": "2026-12-13T07:32:20.106Z",
       "data": {
         "handle": "risbh_cf",
         "rating": 1644,
         "maxRating": 1694
       }
     },
-    "codeforces": {
-      "status": "fresh",
-      "fetchedAt": "2026-12-12T18:04:01.220Z",
-      "data": {
-        "handle": "Sensi__",
-        "rating": 1294,
-        "maxRating": 1310,
-        "rank": "pupil"
-      }
-    },
     "leetcode": {
       "status": "fresh",
-      "fetchedAt": "2026-12-12T18:04:01.221Z",
+      "fetchedAt": "2026-12-13T07:32:20.107Z",
       "data": {
         "handle": "risbhh19",
         "solved": 225,
@@ -34,46 +24,21 @@
         "contests": 4
       }
     },
+    "codeforces": {
+      "status": "fresh",
+      "fetchedAt": "2026-12-13T07:32:20.104Z",
+      "data": {
+        "handle": "Sensi__",
+        "rating": 1294,
+        "maxRating": 1310,
+        "rank": "pupil"
+      }
+    },
     "calendar": {
       "status": "fresh",
-      "fetchedAt": "2026-12-12T18:04:01.219Z",
+      "fetchedAt": "2026-12-13T07:32:20.103Z",
       "data": {
         "days": [
-          {
-            "date": "2025-12-07",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-08",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-09",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-10",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-11",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-12",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-13",
-            "count": 0,
-            "level": 0
-          },
           {
             "date": "2025-12-14",
             "count": 0,
@@ -1893,6 +1858,11 @@
             "date": "2026-12-12",
             "count": 0,
             "level": 0
+          },
+          {
+            "date": "2026-12-13",
+            "count": 0,
+            "level": 0
           }
         ],
         "total": 609
@@ -1900,7 +1870,7 @@
     },
     "github": {
       "status": "fresh",
-      "fetchedAt": "2026-12-12T18:04:01.174Z",
+      "fetchedAt": "2026-12-13T07:32:20.009Z",
       "data": {
         "languages": [
           [
