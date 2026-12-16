@@ -1,23 +1,19 @@
 {
   "version": 1,
-  "refreshedAt": "2026-12-16T03:43:07.186Z",
+  "refreshedAt": "2026-12-16T14:52:47.543Z",
   "sources": {
-    "leetcode": {
+    "codechef": {
       "status": "fresh",
-      "fetchedAt": "2026-12-16T03:43:06.436Z",
+      "fetchedAt": "2026-12-16T14:52:43.307Z",
       "data": {
-        "handle": "risbhh19",
-        "solved": 228,
-        "easy": 138,
-        "medium": 83,
-        "hard": 7,
-        "contestRating": 1264,
-        "contests": 4
+        "handle": "risbh_cf",
+        "rating": 1665,
+        "maxRating": 1694
       }
     },
     "codeforces": {
       "status": "fresh",
-      "fetchedAt": "2026-12-16T03:43:06.434Z",
+      "fetchedAt": "2026-12-16T14:52:43.306Z",
       "data": {
         "handle": "Sensi__",
         "rating": 1294,
@@ -25,9 +21,86 @@
         "rank": "pupil"
       }
     },
+    "leetcode": {
+      "status": "fresh",
+      "fetchedAt": "2026-12-16T14:52:43.308Z",
+      "data": {
+        "handle": "risbhh19",
+        "solved": 229,
+        "easy": 138,
+        "medium": 84,
+        "hard": 7,
+        "contestRating": 1264,
+        "contests": 4
+      }
+    },
+    "github": {
+      "status": "fresh",
+      "fetchedAt": "2026-12-16T14:52:43.267Z",
+      "data": {
+        "languages": [
+          [
+            "Python",
+            1553450
+          ],
+          [
+            "TypeScript",
+            706756
+          ],
+          [
+            "Jupyter Notebook",
+            439604
+          ],
+          [
+            "JavaScript",
+            337279
+          ],
+          [
+            "C++",
+            294718
+          ],
+          [
+            "CSS",
+            139207
+          ],
+          [
+            "HTML",
+            16430
+          ],
+          [
+            "CMake",
+            9339
+          ],
+          [
+            "Dockerfile",
+            6298
+          ],
+          [
+            "PowerShell",
+            5339
+          ],
+          [
+            "C",
+            4972
+          ],
+          [
+            "Shell",
+            4104
+          ],
+          [
+            "Mako",
+            2202
+          ],
+          [
+            "Batchfile",
+            931
+          ]
+        ]
+      }
+    },
     "calendar": {
       "status": "fresh",
-      "fetchedAt": "2026-12-16T03:43:06.434Z",
+      "fetchedAt": "2026-12-16T14:52:43.305Z",
       "data": {
         "days": [
           {
@@ -1872,79 +1945,6 @@
           }
         ],
         "total": 609
-      }
-    },
-    "github": {
-      "status": "fresh",
-      "fetchedAt": "2026-12-16T03:43:06.400Z",
-      "data": {
-        "languages": [
-          [
-            "Python",
-            1553450
-          ],
-          [
-            "TypeScript",
-            706756
-          ],
-          [
-            "Jupyter Notebook",
-            439604
-          ],
-          [
-            "JavaScript",
-            337279
-          ],
-          [
-            "C++",
-            294718
-          ],
-          [
-            "CSS",
-            139207
-          ],
-          [
-            "HTML",
-            16430
-          ],
-          [
-            "CMake",
-            9339
-          ],
-          [
-            "Dockerfile",
-            6298
-          ],
-          [
-            "PowerShell",
-            5339
-          ],
-          [
-            "C",
-            4972
-          ],
-          [
-            "Shell",
-            4104
-          ],
-          [
-            "Mako",
-            2202
-          ],
-          [
-            "Batchfile",
-            931
-          ]
-        ]
-      }
-    },
-    "codechef": {
-      "status": "fresh",
-      "fetchedAt": "2026-12-16T03:43:06.435Z",
-      "data": {
-        "handle": "risbh_cf",
-        "rating": 1644,
-        "maxRating": 1694
       }
     }
   }
