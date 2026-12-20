@@ -1,32 +1,10 @@
 {
   "version": 1,
-  "refreshedAt": "2026-12-19T19:48:59.815Z",
+  "refreshedAt": "2026-12-20T08:03:30.252Z",
   "sources": {
-    "codechef": {
-      "status": "fresh",
-      "fetchedAt": "2026-12-19T19:48:59.153Z",
-      "data": {
-        "handle": "risbh_cf",
-        "rating": 1665,
-        "maxRating": 1694
-      }
-    },
-    "leetcode": {
-      "status": "fresh",
-      "fetchedAt": "2026-12-19T19:48:59.154Z",
-      "data": {
-        "handle": "risbhh19",
-        "solved": 231,
-        "easy": 139,
-        "medium": 85,
-        "hard": 7,
-        "contestRating": 1264,
-        "contests": 4
-      }
-    },
     "codeforces": {
       "status": "fresh",
-      "fetchedAt": "2026-12-19T19:48:59.152Z",
+      "fetchedAt": "2026-12-20T08:03:29.625Z",
       "data": {
         "handle": "Sensi__",
         "rating": 1294,
@@ -34,46 +12,33 @@
         "rank": "pupil"
       }
     },
+    "leetcode": {
+      "status": "fresh",
+      "fetchedAt": "2026-12-20T08:03:29.626Z",
+      "data": {
+        "handle": "risbhh19",
+        "solved": 232,
+        "easy": 139,
+        "medium": 86,
+        "hard": 7,
+        "contestRating": 1264,
+        "contests": 4
+      }
+    },
+    "codechef": {
+      "status": "fresh",
+      "fetchedAt": "2026-12-20T08:03:29.625Z",
+      "data": {
+        "handle": "risbh_cf",
+        "rating": 1665,
+        "maxRating": 1694
+      }
+    },
     "calendar": {
       "status": "fresh",
-      "fetchedAt": "2026-12-19T19:48:59.150Z",
+      "fetchedAt": "2026-12-20T08:03:29.624Z",
       "data": {
         "days": [
-          {
-            "date": "2025-12-14",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-15",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-16",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-17",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-18",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-19",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-20",
-            "count": 0,
-            "level": 0
-          },
           {
             "date": "2025-12-21",
             "count": 0,
@@ -1893,6 +1858,11 @@
             "date": "2026-12-19",
             "count": 0,
             "level": 0
+          },
+          {
+            "date": "2026-12-20",
+            "count": 0,
+            "level": 0
           }
         ],
         "total": 609
@@ -1900,7 +1870,7 @@
     },
     "github": {
       "status": "fresh",
-      "fetchedAt": "2026-12-19T19:48:59.006Z",
+      "fetchedAt": "2026-12-20T08:03:29.597Z",
       "data": {
         "languages": [
           [
