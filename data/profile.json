@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "refreshedAt": "2026-12-22T00:29:56.460Z",
+  "refreshedAt": "2026-12-22T14:57:56.311Z",
   "sources": {
     "leetcode": {
       "status": "fresh",
-      "fetchedAt": "2026-12-22T00:29:55.775Z",
+      "fetchedAt": "2026-12-22T14:57:55.824Z",
       "data": {
         "handle": "risbhh19",
-        "solved": 233,
-        "easy": 139,
+        "solved": 234,
+        "easy": 140,
         "medium": 87,
         "hard": 7,
         "contestRating": 1264,
@@ -17,7 +17,7 @@
     },
     "codeforces": {
       "status": "fresh",
-      "fetchedAt": "2026-12-22T00:29:55.773Z",
+      "fetchedAt": "2026-12-22T14:57:55.822Z",
       "data": {
         "handle": "Sensi__",
         "rating": 1294,
@@ -25,9 +25,18 @@
         "rank": "pupil"
       }
     },
+    "codechef": {
+      "status": "fresh",
+      "fetchedAt": "2026-12-22T14:57:55.823Z",
+      "data": {
+        "handle": "risbh_cf",
+        "rating": 1665,
+        "maxRating": 1694
+      }
+    },
     "calendar": {
       "status": "fresh",
-      "fetchedAt": "2026-12-22T00:29:55.771Z",
+      "fetchedAt": "2026-12-22T14:57:55.821Z",
       "data": {
         "days": [
           {
@@ -1869,18 +1878,9 @@
         "total": 609
       }
     },
-    "codechef": {
-      "status": "fresh",
-      "fetchedAt": "2026-12-22T00:29:55.774Z",
-      "data": {
-        "handle": "risbh_cf",
-        "rating": 1665,
-        "maxRating": 1694
-      }
-    },
     "github": {
       "status": "fresh",
-      "fetchedAt": "2026-12-22T00:29:55.731Z",
+      "fetchedAt": "2026-12-22T14:57:55.790Z",
       "data": {
         "languages": [
           [
