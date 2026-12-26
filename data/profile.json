@@ -1,19 +1,10 @@
 {
   "version": 1,
-  "refreshedAt": "2026-12-25T15:41:15.993Z",
+  "refreshedAt": "2026-12-26T01:07:46.465Z",
   "sources": {
-    "codechef": {
-      "status": "fresh",
-      "fetchedAt": "2026-12-25T15:41:15.424Z",
-      "data": {
-        "handle": "risbh_cf",
-        "rating": 1688,
-        "maxRating": 1694
-      }
-    },
     "codeforces": {
       "status": "fresh",
-      "fetchedAt": "2026-12-25T15:41:15.423Z",
+      "fetchedAt": "2026-12-26T01:07:45.785Z",
       "data": {
         "handle": "Sensi__",
         "rating": 1292,
@@ -21,22 +12,9 @@
         "rank": "pupil"
       }
     },
-    "leetcode": {
-      "status": "fresh",
-      "fetchedAt": "2026-12-25T15:41:15.425Z",
-      "data": {
-        "handle": "risbhh19",
-        "solved": 237,
-        "easy": 140,
-        "medium": 90,
-        "hard": 7,
-        "contestRating": 1264,
-        "contests": 4
-      }
-    },
     "calendar": {
       "status": "fresh",
-      "fetchedAt": "2026-12-25T15:41:15.422Z",
+      "fetchedAt": "2026-12-26T01:07:45.783Z",
       "data": {
         "days": [
           {
@@ -1888,14 +1866,28 @@
             "date": "2026-12-25",
             "count": 0,
             "level": 0
+          },
+          {
+            "date": "2026-12-26",
+            "count": 0,
+            "level": 0
           }
         ],
         "total": 609
       }
     },
+    "codechef": {
+      "status": "fresh",
+      "fetchedAt": "2026-12-26T01:07:45.786Z",
+      "data": {
+        "handle": "risbh_cf",
+        "rating": 1688,
+        "maxRating": 1694
+      }
+    },
     "github": {
       "status": "fresh",
-      "fetchedAt": "2026-12-25T15:41:15.390Z",
+      "fetchedAt": "2026-12-26T01:07:45.601Z",
       "data": {
         "languages": [
           [
@@ -1955,6 +1947,19 @@
             931
           ]
         ]
+      }
+    },
+    "leetcode": {
+      "status": "fresh",
+      "fetchedAt": "2026-12-26T01:07:45.787Z",
+      "data": {
+        "handle": "risbhh19",
+        "solved": 237,
+        "easy": 140,
+        "medium": 90,
+        "hard": 7,
+        "contestRating": 1264,
+        "contests": 4
       }
     }
   }
