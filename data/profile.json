@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "refreshedAt": "2026-12-29T08:18:28.125Z",
+  "refreshedAt": "2026-12-29T16:47:45.537Z",
   "sources": {
     "leetcode": {
       "status": "fresh",
-      "fetchedAt": "2026-12-29T08:18:27.392Z",
+      "fetchedAt": "2026-12-29T16:47:44.846Z",
       "data": {
         "handle": "risbhh19",
         "solved": 240,
@@ -17,7 +17,7 @@
     },
     "codechef": {
       "status": "fresh",
-      "fetchedAt": "2026-12-29T08:18:27.391Z",
+      "fetchedAt": "2026-12-29T16:47:44.845Z",
       "data": {
         "handle": "risbh_cf",
         "rating": 1688,
@@ -26,7 +26,7 @@
     },
     "codeforces": {
       "status": "fresh",
-      "fetchedAt": "2026-12-29T08:18:27.390Z",
+      "fetchedAt": "2026-12-29T16:47:44.843Z",
       "data": {
         "handle": "Sensi__",
         "rating": 1292,
@@ -36,7 +36,7 @@
     },
     "calendar": {
       "status": "fresh",
-      "fetchedAt": "2026-12-29T08:18:27.389Z",
+      "fetchedAt": "2026-12-29T16:47:44.841Z",
       "data": {
         "days": [
           {
@@ -1880,7 +1880,7 @@
     },
     "github": {
       "status": "fresh",
-      "fetchedAt": "2026-12-29T08:18:27.355Z",
+      "fetchedAt": "2026-12-29T16:47:44.764Z",
       "data": {
         "languages": [
           [
